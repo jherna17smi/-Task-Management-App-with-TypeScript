@@ -1,0 +1,134 @@
+Task Management Application (React + TypeScript)
+A fully functional Task Management Web Application built with React and TypeScript.
+This project allows users to create, manage, edit, and delete tasks through a clean, interactive dashboard — demonstrating modern front‑end development practices including type safety, state management, and authentication integration.
+
+📋 Table of Contents
+
+#features
+
+#project-preview
+
+#tech-stack
+
+#folder-structure
+
+#installation--setup
+
+#available-scripts
+
+#how-it-works
+
+#future-improvements
+
+#why-this-project-matters
+
+#author
+✨ Features
+🏠 Dashboard — Displays all user tasks with intuitive management tools.
+➕ Add Tasks — Users can quickly create new tasks with title and description.
+✏️ Edit Tasks — Update task details directly from the task form or detail view.
+❌ Delete Tasks — Instantly remove tasks, with state updates across the app.
+🔒 Auth Integration — Authentication and authorization using Auth0 (configurable).
+🧠 Global State Management — Implemented via React Context API with TypeScript.
+🔍 Strong Type Safety — All data structures strictly typed with TypeScript interfaces.
+🚫 Error Handling — Validations and safe updates for user inputs.
+🖼️ Project Preview
+Sample Dashboard View:
+
+
+
+Task Manager
+[ Task title  ][ Description          ] [Add Task]
+• Cleaning     [Delete]
+• Meeting      [Delete]
+• Writing      [Delete]
+• Organizing   [Delete]
+Each task in this list was dynamically added through the form above. Tasks can be instantly created or deleted without page reloads.
+
+🧰 Tech Stack
+Technology	Purpose
+React	Component‑based front‑end development
+TypeScript	Type safety, better tooling, and predictable code
+Auth0	User authentication and authorization
+HTML / CSS	User interface styling
+Context API	Global state sharing between components
+React Router DOM	Page navigation
+📁 Folder Structure
+
+
+src/
+├── components/
+│   ├── TaskForm.tsx
+│   ├── TaskList.tsx
+│   └── TaskItem.tsx
+│
+├── pages/
+│   ├── Dashboard.tsx
+│   ├── TaskDetail.tsx
+│   ├── Login.tsx
+│   └── Register.tsx
+│
+├── context/
+│   └── TaskContext.tsx
+│
+├── types/
+│   └── task.ts
+│
+├── auth/
+│   └── authProvider.ts
+│
+├── App.tsx
+└── index.tsx
+⚙️ Installation & Setup
+Follow these steps to run the project locally:
+
+Clone the repository
+
+bash
+
+
+git clone [github.com](https://github.com/)<your-username>/ts-task-manager.git
+cd ts-task-manager
+Install dependencies
+
+bash
+
+
+npm install
+Start the development server
+
+bash
+
+
+npm start
+Open in browser
+
+Navigate to 
+localhost
+🧪 Available Scripts
+Command	Description
+npm start	Runs the app in development mode
+npm run build	Builds the app for production
+npm test	Runs tests (if configured)
+npm run eject	Exposes default config (optional)
+🧠 How It Works
+The TaskContext.tsx file manages all task‑related state using React’s Context API.
+The TaskForm.tsx component collects user input, validates it, and creates new typed Task objects.
+The TaskList.tsx component dynamically renders current tasks by mapping over the global state array.
+All files use TypeScript interfaces (from src/types/task.ts) to define exactly what data each component should receive or send.
+Future versions integrate an Auth0 login flow for user authentication.
+🚀 Future Improvements
+Store tasks persistently using a backend API or localStorage.
+Add categories, due dates, and priority tags.
+Implement search and filtering.
+Introduce drag‑and‑drop task reordering.
+Connect to a database (e.g., Firebase, PostgreSQL).
+💡 Why This Project Matters
+This project goes beyond building “just another to‑do app.”
+It demonstrates:
+
+Type‑safe design — enforcing data consistency across all components.
+Clean architecture — separation of UI, logic, and data layers.
+Modern React patterns — hooks, functional components, and Context API.
+Real‑world relevance — integrates with Auth0 for secure authentication.
+It showcases the mindset of a software engineer who builds reliable, maintainable, and scalable front‑end applications. Jose A. Hernandez Soto-Author Software Engineering Student. 
